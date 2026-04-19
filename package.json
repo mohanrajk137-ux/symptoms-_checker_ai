@@ -1,0 +1,18 @@
+{
+  "name": "mediscan-ai",
+  "version": "4.0.0",
+  "description": "MediScan AI — Neural Symptom Diagnostics with 100+ diseases",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "nodemailer": "^6.9.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
